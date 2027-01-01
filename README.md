@@ -1,5 +1,10 @@
 # Nova Andradina — Missões da Cidade Sorriso (piloto)
 
+> **Autor:** Carlos Eduardo Azevedo Rodrigues — Nova Andradina–MS. **O que é:** jogo educativo Nova Andradina — Missões da Cidade Sorriso, em locais reais da cidade.
+> **Acesso:** https://carlos-projetos.github.io/missoes-cidade-sorriso-piloto/
+> **Versão antiga (piloto inicial, congelada). A versão oficial atual é o piloto 2.0:** https://carlos-projetos.github.io/missoes-cidade-sorriso-piloto-2-0/ — este repositório fica guardado como registro, sem apagar nem arquivar.
+
+
 Jogo educativo de fases para crianças de **7 a 12 anos**, em duplas, com missões em locais públicos e bairros reais de **Nova Andradina–MS**: português, matemática, geografia, história local, cidadania, meio ambiente, esporte e cultura.
 
 **Autor/idealizador:** Carlos Eduardo Azevedo Rodrigues
